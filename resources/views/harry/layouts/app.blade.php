@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hogwarts</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body { background-color: #0b0b0f; }
+        a { text-decoration: none; }
+    </style>
+</head>
+<body class="text-white min-h-screen">
+
+<nav class="bg-[#0f0e13] border-b border-[#6a0dad] p-4 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center">
+        <div class="text-2xl font-bold text-[#d4af37]">Hogwarts</div>
+        <div class="flex gap-6">
+            <a href="{{ route('harry.home') }}" class="hover:text-[#d4af37]">Inicio</a>
+            <a href="{{ route('harry.gallery') }}" class="hover:text-[#d4af37]">Personajes</a>
+            <a href="{{ route('harry.spells') }}" class="hover:text-[#d4af37]">Hechizos</a>
+        </div>
+    </div>
+</nav>
+
+<main class="container mx-auto mt-6 mb-10 px-4">
+    @yield('content')
+</main>
+
+</body>
+</html>
